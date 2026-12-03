@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>APLIKASI CBT QURDIS</title>
+
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/9/98/Kota_Bengkulu.png">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .iframe-container {
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="iframe-container">
+
+    <iframe
+      id="app"
+      src="https://script.google.com/macros/s/AKfycbzofJlWu02JyX7kiiCvi-qs0G7vvr1AFc86Np5r8y0oDeMQDXe2_Ftui1ZVx3ZvUzFhPA/exec"
+      scrolling="yes"
+      allowfullscreen="true"
+      webkitallowfullscreen="true">
+    </iframe>
+
+  </div>
+
+</body>
+</html>
