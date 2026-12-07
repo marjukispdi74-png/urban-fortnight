@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTs Nuris - Madrasah Tsanawiyah Nurul Islam</title>
+    <!-- Menggunakan Tailwind CSS untuk desain responsif dan modern -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Animasi halus untuk transisi gambar */
+        img {
+            transition: opacity 0.3s ease-in-out, transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navbar / Navigasi -->
+    <header class="bg-emerald-800 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo & Nama Sekolah -->
+                <div class="flex items-center space-x-3">
+                    <!-- PENTING: Gunakan jalur relatif tanpa garis miring di awal (misal: 'assets/logo.png', BUKAN '/assets/logo.png') -->
+                    <img src="assets/logo.png" 
+                         alt="Logo MTs Nuris" 
+                         class="h-10 w-10 rounded-full bg-white p-1 object-contain"
+                         onerror="this.onerror=null; this.src='https://placehold.co/100x100/ffffff/065f46?text=NURIS';">
+                    <div>
+                        <span class="font-bold text-lg tracking-wide block leading-none">MTs NURIS</span>
+                        <span class="text-xs text-emerald-200">Madrasah Tsanawiyah</span>
+                    </div>
+                </div>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#beranda" class="hover:text-emerald-200 transition">Beranda</a>
+                    <a href="#profil" class="hover:text-emerald-200 transition">Profil</a>
+                    <a href="#galeri" class="hover:text-emerald-200 transition">Galeri Kegiatan</a>
+                    <a href="#kontak" class="hover:text-emerald-200 transition">Kontak</a>
+                </nav>
+
+                <!-- Tombol Menu Mobile -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-emerald-700 focus:outline-none">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-emerald-900 px-4 pt-2 pb-4 space-y-2">
+            <a href="#beranda" class="block py-2 px-3 rounded hover:bg-emerald-800">Beranda</a>
+            <a href="#profil" class="block py-2 px-3 rounded hover:bg-emerald-800">Profil</a>
+            <a href="#galeri" class="block py-2 px-3 rounded hover:bg-emerald-800">Galeri Kegiatan</a>
+            <a href="#kontak" class="block py-2 px-3 rounded hover:bg-emerald-800">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative bg-emerald-900 text-white py-20 lg:py-28 overflow-hidden">
+        <!-- Gambar Latar dengan Fallback Otomatis -->
+        <div class="absolute inset-0 opacity-25">
+            <img src="assets/gedung-sekolah.jpg" 
+                 alt="Gedung MTs Nuris" 
+                 class="w-full h-full object-cover"
+                 onerror="this.onerror=null; this.src='https://placehold.co/1200x600/064e3b/a7f3d0?text=Gedung+Sekolah+MTs+Nuris';">
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-emerald-700/80 text-emerald-100 text-xs font-semibold tracking-wider uppercase mb-4">
+                Selamat Datang di Portal Resmi
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-bold tracking-tight mb-6">
+                Mencetak Generasi Islami, Cerdas, dan Berakhlakul Karimah
+            </h1>
+            <p class="max-w-2xl mx-auto text-emerald-100 text-base sm:text-lg mb-8">
+                Website resmi MTs Nuris. Menyajikan informasi akademik, kegiatan kesiswaan, dan pendaftaran peserta didik baru secara daring.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#profil" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-3 px-6 rounded-xl shadow-lg transition">
+                    Tentang Kami
+                </a>
+                <a href="#galeri" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold py-3 px-6 rounded-xl border border-white/30 transition">
+                    Lihat Galeri
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil Singkat -->
+    <section id="profil" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="rounded-2xl overflow-hidden shadow-xl bg-white p-2">
+                <!-- Contoh Gambar Kepala Sekolah / Kegiatan Belajar -->
+                <img src="assets/profil.jpg" 
+                     alt="Kegiatan Belajar Mengajar MTs Nuris" 
+                     class="w-full h-72 sm:h-80 object-cover rounded-xl"
+                     onerror="this.onerror=null; this.src='https://placehold.co/600x400/e2e8f0/1e293b?text=Foto+Profil+Sekolah';">
+            </div>
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold text-emerald-900 mb-4">Profil MTs Nuris</h2>
+                <p class="text-slate-600 leading-relaxed mb-4">
+                    MTs Nuris berkomitmen memadukan kurikulum pendidikan nasional dengan nilai-nilai kepesantrenan untuk membentuk karakter siswa yang unggul dalam ilmu pengetahuan umum maupun ilmu agama.
+                </p>
+                <ul class="space-y-3 text-slate-700">
+                    <li class="flex items-center space-x-3">
+                        <i class="fas fa-check-circle text-emerald-600"></i>
+                        <span>Tenaga Pendidik Profesional & Berpengalaman</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fas fa-check-circle text-emerald-600"></i>
+                        <span>Program Tahfidz Al-Qur'an & Kajian Kitab</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fas fa-check-circle text-emerald-600"></i>
+                        <span>Ekstrakurikuler Pramuka, Paskibra, dan Seni Islami</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Kegiatan -->
+    <section id="galeri" class="py-16 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-emerald-900">Galeri Kegiatan</h2>
+                <p class="text-slate-600 mt-2">Dokumentasi aktivitas siswa dan guru di lingkungan madrasah.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item Galeri 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition">
+                    <img src="assets/kegiatan1.jpg" 
+                         alt="Upacara Bendera" 
+                         class="w-full h-52 object-cover"
+                         onerror="this.onerror=null; this.src='https://placehold.co/600x400/047857/ffffff?text=Kegiatan+1';">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-800">Upacara & Apel Pagi</h3>
+                        <p class="text-sm text-slate-600 mt-1">Pembinaan kedisiplinan dan nasionalisme setiap hari Senin.</p>
+                    </div>
+                </div>
+
+                <!-- Item Galeri 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition">
+                    <img src="assets/kegiatan2.jpg" 
+                         alt="Pembelajaran Kelas" 
+                         class="w-full h-52 object-cover"
+                         onerror="this.onerror=null; this.src='https://placehold.co/600x400/047857/ffffff?text=Kegiatan+2';">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-800">Kegiatan Belajar Aktif</h3>
+                        <p class="text-sm text-slate-600 mt-1">Suasana belajar interaktif berbasis teknologi dan diskusi.</p>
+                    </div>
+                </div>
+
+                <!-- Item Galeri 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition">
+                    <img src="assets/kegiatan3.jpg" 
+                         alt="Ekstrakurikuler" 
+                         class="w-full h-52 object-cover"
+                         onerror="this.onerror=null; this.src='https://placehold.co/600x400/047857/ffffff?text=Kegiatan+3';">
+                    <div class="p-5">
+                        <h3 class="font-bold text-lg text-slate-800">Ekstrakurikuler & Pramuka</h3>
+                        <p class="text-sm text-slate-600 mt-1">Mengembangkan bakat, minat, dan kemandirian peserta didik.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-emerald-950 text-emerald-200 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-bold text-white text-lg mb-2">MTs Nuris</p>
+            <p class="text-sm mb-6">Mewujudkan Pendidikan Berkualitas dan Berkarakter</p>
+            <div class="border-t border-emerald-800 pt-6 text-xs text-emerald-400">
+                &copy; 2026 MTs Nuris. Hak Cipta Dilindungi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Perbaikan Jalur Gambar Otomatis & Interaksi UI -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // 1. Toggle Menu Mobile
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            // 2. Skrip Perbaikan Jalur Gambar Otomatis untuk GitHub Pages
+            // GitHub Pages sering gagal memuat gambar jika diawali '/' (root) atau salah huruf besar/kecil ekstensi
+            const allImages = document.querySelectorAll('img');
+            allImages.forEach(img => {
+                const currentSrc = img.getAttribute('src');
+                if (currentSrc && currentSrc.startsWith('/')) {
+                    // Hapus garis miring di awal agar menjadi jalur relatif (misal: '/img/foto.jpg' -> 'img/foto.jpg')
+                    img.setAttribute('src', currentSrc.substring(1));
+                }
+            });
+        });
+    </script>
+</body>
+</html>
